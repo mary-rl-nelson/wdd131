@@ -6,7 +6,7 @@
     <meta name="description" content="The Story Seed is a tool that helps you generate story ideas and prompts for creative writing.">
     <meta name="author" content="Mary Frazier">
 
-    <link rel="icon" href="images/seed-favicon.png" type="image/png">
+    <link rel="icon" href="images/seedling-favicon.png" type="image/png">
 
     <title>The Story Seed</title>
 
@@ -28,7 +28,7 @@
 <body>
     <header>
         <div class="logo-container">
-            <a href="the-story-seed.html" class="logo">
+            <a href="index.html" class="logo">
                 <img src="images/seedling.png"
                     alt="The Story Seed Logo"
                     class="logo-image">
@@ -45,13 +45,12 @@
         </div>
 
         <nav class="hide">
-            <a href="the-story-seed.html">Explore Prompts</a>
+            <a href="index.html">Explore Prompts</a>
             <a href="plant-a-seed.html">Plant a Seed</a>
         </nav>
     </header>
 
     <main>
-        <!-- HERO IMAGE -->
 
         <div class="hero">
             <img src="images/glowing-tree.png"
@@ -59,7 +58,6 @@
                 class="hero-image">
         </div>
 
-        <!-- PROMPT GENERATOR -->
 
         <div class="generate-container">
             <h2>Welcome to The Story Seed</h2>
@@ -77,7 +75,7 @@
                 <label for="genre-select">Select a Genre:</label>
 
                 <select class="genre-select" id="genre-select">
-                    <option value="">-- Select a Genre --</option>
+                    <option value="" disabled selected>-- Select a Genre --</option>
                     <option value="all">All Genres</option>
                     <option value="surprise">Surprise Me!</option>
                     <option value="adventure">Adventure</option>
@@ -90,6 +88,7 @@
                     <option value="paranormal">Paranormal</option>
                     <option value="romance">Romance</option>
                     <option value="sci-fi">Science Fiction</option>
+                    <option value="other">Other</option>
                 </select>
 
                 <button id="generate-prompt" type="button">
@@ -97,8 +96,6 @@
                 </button>
             </div>
         </div>
-
-        <!-- PROMPT CARDS -->
 
         <div class="prompt-container">
             <article class="prompt-card">
@@ -119,7 +116,32 @@
     </main>
 
     <footer>
-        <p>The Story Seed: Let Your Imagination Grow</p>
+
+        <div class="footer-brand">
+            <a href="index.html" class="logo">
+                <img src="images/seedling.png"
+                    alt="The Story Seed Logo"
+                    class="logo-image">
+            </a>
+            <p>The Story Seed: Let Your Imagination Grow</p>
+        </div>
+
+        <div class="social">
+            <!-- Social media icons provided under CC from
+                https://www.iconfinder.com/AlfredoCreates -->
+            <a href="https://www.instagram.com/">
+                <img src="images/instagram_icon.svg" alt="Instagram">
+            </a>
+
+            <a href="https://www.youtube.com/">
+                <img src="images/youtube_icon.svg" alt="YouTube">
+            </a>
+
+            <a href="https://www.pinterest.com/">
+                <img src="images/pinterest_icon.svg" alt="Pinterest">
+            </a>
+        </div>
+
     </footer>
 </body>
 </html>

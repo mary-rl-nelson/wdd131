@@ -195,6 +195,7 @@ main {
     padding: 5px 15px;
     border-radius: 5px;
     font-size: 0.9em;
+    text-transform: capitalize;
 }
 
 .prompt-card h3 {
@@ -225,6 +226,208 @@ footer p {
 }
 
 
+/* PLANT A SEED INTRODUCTION */
+
+.plant-intro {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 30px;
+}
+
+.plant-image {
+    width: 100%;
+    border-radius: 12px;
+    margin: 20px 0;
+}
+
+.inspiration {
+    font-family: "Lora", serif;
+    font-style: italic;
+}
+
+.promptForm {
+    width: 100%;
+}
+
+/* PLANT A SEED FORM */
+
+.wrapper {
+    padding: 30px 20px;
+}
+
+.wrapper h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.wrapper > p {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 30px;
+    line-height: 1.7;
+}
+
+.promptForm {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 25px;
+    border: 2px solid #C4A46B;
+    border-radius: 12px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.promptForm .genre-select-container {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    margin: 0;
+}
+
+.promptForm label {
+    font-weight: 600;
+}
+
+.promptForm input,
+.promptForm select,
+.promptForm textarea {
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #f8eed9;
+    color: #303B32;
+    border: 1px solid #71816D;
+    border-radius: 8px;
+    padding: 12px;
+    font-family: "Nunito", sans-serif;
+    font-size: 1em;
+}
+
+.promptForm textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+.plant-seed {
+    background-color: #303B32;
+    color: #eed9af;
+    border: 1px solid #303B32;
+    border-radius: 8px;
+    padding: 12px 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.plant-seed:hover {
+    background-color: #C4A46B;
+    color: #303B32;
+}
+
+.promptForm {
+    background-color: #f3e4c6;
+    box-shadow: 0 4px 15px rgba(48, 59, 50, 0.12);
+}
+
+.promptForm h3 {
+    text-align: center;
+    font-size: 1.8rem;
+    margin-bottom: 5px;
+}
+
+.plant-image {
+    box-shadow: 0 5px 15px rgba(48, 59, 50, 0.2);
+}
+
+
+/* FOOTER */
+
+footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 20px 30px;
+    gap: 15px;
+    font-size: 0.9em;
+}
+
+.footer-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer-brand .logo img {
+    width: 50px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/*SOCIAL*/
+
+.social {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.social img {
+    width: 25px;
+    filter: invert(1);
+    opacity: 0.4;
+}
+
+.social a:hover img {
+    opacity: 0.2;
+}
+
+/* FORM CONFIRMATION - AI helped me stylize this box*/
+
+#output {
+    background-color: #a4ba9f;
+    color: #303B32;
+    border: 2px solid #303B32;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    line-height: 1.7;
+}
+
+#output h3 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+
+#output p {
+    margin: 0;
+}
+
+#output img {
+    width: 50px;
+    margin-bottom: 10px;
+}
+
+#output:empty {
+    padding: 0;
+    border: none;
+    background: none;
+    margin-top: -20px;
+}
+
+
+
+
+
 /* MEDIUM SCREENS */
 
 @media screen and (min-width: 700px) {
@@ -253,6 +456,21 @@ footer p {
         justify-content: center;
         align-items: center;
     }
+
+    footer {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .footer-brand {
+        flex-direction: row;
+        gap: 15px;
+    }
+
+    .footer-brand .logo img {
+        width: 60px;
+    }
 }
 
 
@@ -275,5 +493,36 @@ footer p {
     .logo-container {
         padding: 0;
         width: auto;
+    }
+
+    .wrapper {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 600px));
+        justify-content: center;
+        align-items: center;
+        gap: 60px;
+        padding: 50px;
+    }
+
+    .plant-intro {
+        margin: 0 auto;
+    }
+
+    .prompt-container {
+        max-width: 1200px;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .prompt-card {
+        margin-bottom: 0;
+    }
+
+    .prompt-card:only-child {
+        grid-column: 1 / -1;
+        width: 100%;
+        max-width: 800px;
+        margin: 0 auto;
     }
 }
