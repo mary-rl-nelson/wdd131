@@ -3,6 +3,10 @@ body {
     background-color: #1c221d;
     color: #eed9af;
     margin: 0 auto;
+
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
 }
 
 h1, h2, h3 {
@@ -90,6 +94,7 @@ main {
     color: #303B32;
     border: 5px solid #C4A46B;
     padding-bottom: 30px;
+    flex: 1;
 }
 
 .hero-image {
@@ -186,6 +191,9 @@ main {
     border-radius: 12px;
     padding: 25px;
     margin-bottom: 20px;
+
+    display: flex;
+    flex-direction: column;
 }
 
 .genre-tag {
@@ -196,6 +204,7 @@ main {
     border-radius: 5px;
     font-size: 0.9em;
     text-transform: capitalize;
+    align-self: flex-start;
 }
 
 .prompt-card h3 {
@@ -211,6 +220,13 @@ main {
 .copy-prompt {
     display: block;
     margin-left: auto;
+    margin-top: auto;
+}
+
+.prompt-author {
+    font-family: "Lora", serif;
+    font-style: italic;
+    font-size: 0.85em;
 }
 
 
