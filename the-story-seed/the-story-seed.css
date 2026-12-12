@@ -1,0 +1,279 @@
+body {
+    font-family: "Nunito", sans-serif;
+    background-color: #1c221d;
+    color: #eed9af;
+    margin: 0 auto;
+}
+
+h1, h2, h3 {
+    font-family: "Macondo Swash Caps", cursive;
+}
+
+
+/* HEADER */
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #1c221d;
+}
+
+.logo img {
+    width: 80px;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+    width: 100%;
+}
+
+.home-title {
+    margin: 0;
+}
+
+
+/* HAMBURGER MENU */
+
+.menu-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+}
+
+.bar1, .bar2, .bar3 {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background-color: #eed9af;
+    margin: 5px 0;
+    border-radius: 2px;
+}
+
+
+/* NAVIGATION */
+
+nav {
+    width: 100%;
+    background-color: #303B32;
+    font-family: "Lora", serif;
+}
+
+nav a {
+    padding: 12px 20px;
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    color: #eed9af;
+    border-top: 1px solid #71816D;
+}
+
+nav a:hover {
+    color: #C4A46B;
+    text-decoration: underline;
+}
+
+.hide {
+    display: none;
+}
+
+
+/* MAIN */
+
+main {
+    background-color: #eed9af;
+    color: #303B32;
+    border: 5px solid #C4A46B;
+    padding-bottom: 30px;
+}
+
+.hero-image {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+    border-bottom: 5px solid #C4A46B;
+
+}
+
+
+/* PROMPT GENERATOR */
+
+.generate-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.generate-container h2 {
+    margin-bottom: 20px;
+}
+
+.generate-container p {
+    max-width: 700px;
+    margin: 0 auto 25px;
+    line-height: 1.7;
+    font-size: 1.05rem;
+}
+
+.generate-container hr {
+    width: 120px;
+    margin: 15px auto;
+    border: 1px solid #C4A46B;
+    opacity: 1;
+}
+
+
+/* GENRE SELECT */
+
+.genre-select-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 1em;
+}
+
+.genre-select {
+    background-color: #eed9af;
+    color: #303B32;
+    border: 1px solid #303B32;
+    border-radius: 8px;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 1em;
+}
+
+
+/* BUTTONS */
+
+#generate-prompt, .copy-prompt {
+    background-color: #C4A46B;
+    color: #303B32;
+    border: 1px solid #C4A46B;
+    padding: 10px 20px;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+#generate-prompt:hover, .copy-prompt:hover {
+    background-color: #303B32;
+    color: #eed9af;
+}
+
+
+/* PROMPT CONTAINER */
+
+.prompt-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+
+/* PROMPT CARDS */
+
+.prompt-card {
+    border: 2px solid #C4A46B;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+.genre-tag {
+    display: inline-block;
+    background-color: #303B32;
+    color: #eed9af;
+    padding: 5px 15px;
+    border-radius: 5px;
+    font-size: 0.9em;
+}
+
+.prompt-card h3 {
+    margin: 10px 0;
+}
+
+.prompt-text {
+    line-height: 1.7;
+    font-size: 1.1em;
+    margin-bottom: 20px;
+}
+
+.copy-prompt {
+    display: block;
+    margin-left: auto;
+}
+
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin: 0;
+}
+
+
+/* MEDIUM SCREENS */
+
+@media screen and (min-width: 700px) {
+
+    .menu-btn {
+        display: none;
+    }
+
+    nav, nav.hide {
+        display: flex;
+        justify-content: center;
+        gap: 60px;
+        font-size: 1.2em;
+    }
+
+    nav a {
+        border: none;
+    }
+
+    .hero-image {
+        height: 350px;
+    }
+
+    .genre-select-container {
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+    }
+}
+
+
+/* LARGE SCREENS */
+
+@media screen and (min-width: 1000px) {
+
+    header {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 10px 30px;
+    }
+
+    nav, nav.hide {
+        width: auto;
+        background-color: transparent;
+        gap: 30px;
+    }
+
+    .logo-container {
+        padding: 0;
+        width: auto;
+    }
+}
